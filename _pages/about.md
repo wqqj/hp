@@ -12,7 +12,7 @@ redirect_from:
 
 <!-- I'm a final year undergraduate student in artificial intelligence (with honors) at [Xi'an Jiaotong University (XJTU)](http://en.xjtu.edu.cn). I'm interested in natural language processing, multimodal learning and computer vision. -->
 
-I am a Machine Learning Engineer at TikTok (July 2026 – Present). I received my M.S. in Computer Science from the [New Jersey Institute of Technology (NJIT)](https://www.njit.edu/) in May 2026 and my B.S. in Artificial Intelligence (with honors) from the AI Experimental Class at [Xi’an Jiaotong University (XJTU)](http://en.xjtu.edu.cn) in June 2024.
+I am a Machine Learning Engineer at TikTok (July 2026 – Present). I received my M.S. in Computer Science from the [New Jersey Institute of Technology (NJIT)](https://www.njit.edu/) in May 2026 and my B.E. in Artificial Intelligence (with honors) from the AI Experimental Class at [Xi’an Jiaotong University (XJTU)](http://en.xjtu.edu.cn) in June 2024.
 <!-- I'm looking for an internship! -->
 <!-- <b style="color:red">I'm looking for PhD opportunities in Fall 2024!</b> -->
 
