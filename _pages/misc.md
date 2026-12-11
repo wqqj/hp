@@ -1,4 +1,5 @@
 ---
+published: false
 permalink: /misc/
 title: "Miscellanea"
 author_profile: true

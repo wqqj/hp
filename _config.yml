@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Qiujing Wang 王秋景"
 title_separator          : "-"
 name                     : &name "Qiujing Wang"
-description              : &description "personal description"
+description              : &description "Qiujing Wang's homepage — Machine Learning Engineer at TikTok"
 url                      : https://qiujing.wang # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "wqqj/hp"
@@ -73,16 +73,16 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  "google-gtag" # false (default), "google", "google-universal", "google-gtag" (GA4), "custom"
   google:
-    tracking_id          :
+    tracking_id          : "G-YVM6MNVFDQ" # GA4 measurement ID
 
 
 # Site Author
 author:
   name             : "Qiujing Wang 王秋景"
   avatar           : "profile2.jpg"
-  bio              : "Ph.D. student" #"Final year undergrad @ XJTU"
+  # bio              : "Ph.D. student" #"Final year undergrad @ XJTU"
   location         : # "Xi'an, China"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      :
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/wqqj/"
+  linkedin         : "wqqj"
   orcid            : 
   pinterest        :
   soundcloud       :
@@ -117,7 +117,7 @@ author:
   wikipedia        :
   # custom
   bilibili         : 
-  wechat           : qiujing_w
+  # wechat           : qiujing_w
   music            : 
 
 
@@ -146,6 +146,10 @@ exclude:
   - config
   - gulpfile.js
   - log
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
   - node_modules
   - package.json
   - tmp

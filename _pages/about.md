@@ -12,11 +12,11 @@ redirect_from:
 
 <!-- I'm a final year undergraduate student in artificial intelligence (with honors) at [Xi'an Jiaotong University (XJTU)](http://en.xjtu.edu.cn). I'm interested in natural language processing, multimodal learning and computer vision. -->
 
-I'm a Master student in Computer Science at [New Jersey Institute of Technology(NJIT)](https://www.njit.edu/).
+I am a Machine Learning Engineer at TikTok (July 2026 – Present). I received my M.S. in Computer Science from the [New Jersey Institute of Technology (NJIT)](https://www.njit.edu/) and my B.S. in Artificial Intelligence from the AI Experimental Class at [Xi’an Jiaotong University (XJTU)](http://en.xjtu.edu.cn).
 <!-- I'm looking for an internship! -->
 <!-- <b style="color:red">I'm looking for PhD opportunities in Fall 2024!</b> -->
 
-Working Papers
+Publications
 ===
 <font color=gray size=3> <sup>*</sup>Equal contribution  </font>
 - <b> Few-Shot Character Understanding in Movies as an Assessment to Meta-Learning of Theory-of-Mind</b><br>
@@ -36,10 +36,12 @@ _Preprint_, 2024, [[Paper]](https://arxiv.org/abs/2402.07271)<br>
 
 Experience
 ===
+- <b>MLE</b> @ TikTok<br>
+  Time: 2026.07 -- Present<br>
 - <b>Summer Intern</b> @ Core Local Commerce, Meituan<br>
   Topic: Multimodal LLM for Dianping Homepage Moderation.<br>
   Advisor: Chenglin Sun, Liang Ji<br>
-  Time: 2025.06 -- Present<br>
+  Time: 2025.06 -- 2025.09<br>
 - <b>Research Intern</b> @ WeChat AI, Tencent<br>
   Topic: Character modeling in books and screenplays.<br>
   Advisor: [Mo Yu](https://sites.google.com/site/moyunlp)<br>

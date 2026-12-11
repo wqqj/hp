@@ -114,6 +114,11 @@
   @include breakpoint($large) {
     margin-top: 10px;
     margin-bottom: 10px;
+
+    /* no bio below the name: keep the gap the bio used to provide */
+    &:last-child {
+      margin-bottom: 20px;
+    }
   }
 }
 .sidebar .author__name {
