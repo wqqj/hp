@@ -223,6 +223,13 @@
 
   li {
     white-space: nowrap;
+
+    /* in the sidebar column, wrap long entries instead of overflowing into the content */
+    @include breakpoint($large) {
+      white-space: normal;
+      overflow-wrap: anywhere;
+      margin-right: -40px; /* may use part of the gutter before wrapping */
+    }
   }
 
   a {
